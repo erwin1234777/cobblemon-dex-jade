@@ -1,0 +1,37 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+    modId="${mod_id}"
+    version="${mod_version}"
+    displayName="${mod_name}"
+    description='''${mod_description}'''
+
+[[dependencies.cobblemonjadedex]]
+    modId="forge"
+    mandatory=true
+    versionRange="${forge_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.cobblemonjadedex]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.cobblemonjadedex]]
+    modId="cobblemon"
+    mandatory=true
+    versionRange="[1.5.2,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.cobblemonjadedex]]
+    modId="jade"
+    mandatory=true
+    versionRange="[11,)"
+    ordering="AFTER"
+    side="BOTH"
